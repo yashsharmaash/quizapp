@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Cinzel', serif;
+    background: url('../images/hogwarts-banner.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #f0f0f0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 60px auto;
+    background: rgba(0, 0, 0, 0.85);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+    border: 2px solid #6d4c41;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 40px;
+    color: #ffd700;
+    text-shadow: 0 0 10px #ff9800;
+}
+
+.question-block {
+    margin-bottom: 35px;
+    padding: 25px;
+    background: rgba(30, 30, 30, 0.9);
+    border-left: 6px solid #ba9b57;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.question-block:hover {
+    transform: scale(1.01);
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+}
+
+.question {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #e0c97f;
+}
+
+.options label {
+    display: block;
+    margin: 10px 0;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.options label:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+input[type="radio"] {
+    margin-right: 12px;
+    transform: scale(1.2);
+    accent-color: #ffd700;
+}
+
+.submit-section {
+    text-align: center;
+    margin-top: 40px;
+}
+
+button {
+    background-color: #ffd700;
+    color: #1a1a1a;
+    border: none;
+    padding: 14px 32px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #ffd700;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #e0c200;
+    box-shadow: 0 0 20px #ffeb3b, 0 0 30px #ffd700 inset;
+}

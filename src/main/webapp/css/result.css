@@ -1,0 +1,59 @@
+body {
+    background-color: #0d0d0d;
+    color: #fff;
+    font-family: 'Cinzel', serif;
+    text-align: center;
+    padding-top: 100px;
+    background-image: url('../images/magic-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.result-container {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 40px;
+    border-radius: 20px;
+    width: 50%;
+    margin: 0 auto;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+.house-box {
+    font-size: 2rem;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* House styles */
+.gryffindor {
+    color: #ae0001;
+}
+
+.ravenclaw {
+    color: #000a90;
+}
+
+.hufflepuff {
+    color: #ecb939;
+}
+
+.slytherin {
+    color: #2a623d;
+}
+
+.home-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background 0.3s ease;
+}
+
+.home-btn:hover {
+    background-color: #555;
+}
